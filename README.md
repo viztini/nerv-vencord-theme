@@ -17,4 +17,4 @@ A dark, TUI-style Discord theme for Vencord, based on the System24 theme by refa
 ## Credits
 
 *   **Original System24 Theme:** [refact0r](https://github.com/refact0r/system24)
-*   **Color Scheme:** Gemini
+*   **Color Scheme:** viztini
